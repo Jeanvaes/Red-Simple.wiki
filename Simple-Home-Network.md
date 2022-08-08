@@ -1,4 +1,4 @@
-# SIMPLE NETWORK AT JUANITA'S HOME
+# Simple Network at Juanita's Home
 ## Objetivo
 Se busca que por medio de una red, la familia de Juanita y ella puedan acceder a una red y también llegar al servidor cisco.com, ubicado en una parte lejana de la casa, utilizando el software Packet Tracer.
 
