@@ -5,13 +5,34 @@ Se busca que por medio de una red, la familia de Juanita y ella puedan acceder a
 ## Desarrollo
 ### Disposición
 Se creó una red a la que se conectan 8 dispositivos de Packet Tracer los cuales son:
-- 2 Computadores de escritorio conectados a través de cable de cobre directo
+- 2 Computadores de escritorio conectados a través de cable de cobre directo}
+
+![pc sala](https://user-images.githubusercontent.com/99001433/183514968-c03cc2b0-1f96-4c46-8961-35f81a757cdd.png)
+![pc habitacion](https://user-images.githubusercontent.com/99001433/183515035-41adf0f1-1d89-4e55-8576-5e23e3d402ad.png)
+
 - 1 Laptop conectada de manera inalámbrica
+
+![laptop](https://user-images.githubusercontent.com/99001433/183515127-91ff13a5-9359-4634-b60a-b34416b15177.png)
+
 - 1 Smartphone conectado de manera inalámbrica
+
+![phone](https://user-images.githubusercontent.com/99001433/183515143-22e2f1a8-21ec-4b6a-b572-8559d4ad96b2.png)
+
 - 1 Cable Modem
+
+![modem](https://user-images.githubusercontent.com/99001433/183515180-b64c260b-3a76-406d-8974-003ff5ec0f3b.png)
+
 - 1 Wireless Router
+
+![router](https://user-images.githubusercontent.com/99001433/183515221-fad97d37-109c-4d9a-a67e-b5283f49658b.png)
+
 - 1 Nube de Internet
+
+![nube](https://user-images.githubusercontent.com/99001433/183515248-d633fcbe-fa89-44ab-8556-b19ac19749c3.png)
+
 - 1 servidor
+
+![server](https://user-images.githubusercontent.com/99001433/183515270-84b0e3ff-04d4-46ec-9cac-dd1266de0894.png)
 
 Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un cable modem mediante, el modem se encuentra conectado a la nube que representa al internet, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo. Lo mencionado anteriormente representa una red simple con el objetivo de conectarse y acceder al servicio de un servidor.
 
@@ -31,9 +52,13 @@ En la topología lógica:
 
 - La "nube de internet" tiene activo su puerto Ethernet6 el cual se conecta con el puerto FastEthernet0 del servidor cisco.com.
 
+![cable coaxial](https://user-images.githubusercontent.com/99001433/183515434-62883a9c-1b30-4f78-853c-25468fd329af.png)
+![cable cobre](https://user-images.githubusercontent.com/99001433/183515436-c5dc5252-a144-4948-90a6-8303970a5a87.png)
+
 ### Modo Físico
 En el modo físico se puede observar la ubicación real de los dispositivos en la casa de Juanita, también se observa una forma de cableado de la red en la casa física, de igual manera, por medio de una función de Packet Tracer se puede ver el rango de señal radioeléctrica del router ubicado en la sala para conexiones Wireless.
 
+![fisica casa](https://user-images.githubusercontent.com/99001433/183515544-61812ef6-6397-4b68-a449-a301499f8938.png)
 
 ### Tipos de Red
 En la casa de Juanita se implementa una red LAN (Local Area Network) la cual se conecta al internet por medio del cable modem y al otro lado tenemos una red LAN con el servidor **cisco.com**
@@ -41,27 +66,35 @@ En la casa de Juanita se implementa una red LAN (Local Area Network) la cual se 
 ### Topología de Red
 La topología conformada por los 2 computadores de escritorio, laptop, smartphone y router se puede describir como una topología de estrella, ya que estos 4 dispositivos terminales están conectados a un router inalámbrico simulando el centro de la estrella.
 
+![topologia](https://user-images.githubusercontent.com/99001433/183515586-f4cba43a-b5ca-4ab3-a7e3-2053bb81394a.png)
 
 ## Configuración de Servicios
-#### Router
+### Router
 Como primera configuración se asignó una dirección IPv4 estática al router la cual es **192.168.0.1**, con una Subnet Mask **255.255.255.0**.
 
 Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectado con un rango de **192.168.0.99-148**. Además de esto, se le asignó una dirección IP al servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos cuya dirección es **200.55.120.120**.
 
+![router network setup](https://user-images.githubusercontent.com/99001433/183515781-53c4494c-9c71-4c5c-9121-530f6d6a15b5.png)
+
 Finalmente se configuró el nombre de la red Wireles o SSID a la cual se conectaron el smartphone y la laptop.
 
-#### Servidor
+![router wireless settings](https://user-images.githubusercontent.com/99001433/183515810-219e4b5c-2a64-4bc1-a047-a2c171574124.png)
+
+### Servidor
 El servidor, encargado de almacenar la información que se encuentra en la página, está configurado con una dirección IP estática, que es la misma IPv4 del servidor DNS que se digito en el router la cual es **200.55.120.120**; luego se digitó una Subnet Mask, una Default Gateway y, finalmente, se prosiguió con el servicio DNS en el cual se registró la pagina **cisco.com** en la IP **200.55.120.120**.
 
+![server DNS](https://user-images.githubusercontent.com/99001433/183515834-e3657f3e-6211-4b6e-ace9-bb6e79c31c5a.png)
 
-
-#### Dispositivos
+### Dispositivos
 Los dispositivos que se encuentran dentro del hogar están configurados según su tipo de conexión. Los computadores de escritorio que están conectados por cable no necesitaron de ninguna configuración distinta de obtener su IPv4 por medio del servidor DHCP del router, mientras que los dispositivos inalámbricos los cuales son la laptop y el smartphone, establecieron su conexión en una interfaz la cual detecta la señal del router y muestra su SSID para identificarlo, y también pidieron su IPv4 por medio del servidor DHCP.
+
+![pc ip](https://user-images.githubusercontent.com/99001433/183515910-08b14931-2896-42bb-937e-9420cd591f81.png)
 
 En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para poder conectarse de forma inalámbrica, ya que por defecto viene diseñada para conectarse mediante cable de cobre directo. El proceso fue apagar la laptop, quitar el modulo de conexión guiada y cambiarlo por el **WPC300N** para conexiones Wireless. 
 
 ## Referencias
 [1] “Simple Network - Getting Started with cisco Packet Tracer” www.cisco.com.
+[2] "Imagen"
 
 ## Desafíos
 Unos de los desafíos encontrados en la elaboración de la red, fue que en la configuración del servidor DNS en el router tenia una IP obtenida de modo estática, que tocaba colocarla como IPv4 del servidor en donde estaba montada la pagina web. Luego nos dimos cuenta que esa IP en el router es la IP de un servidor que esta en otro lugar..
