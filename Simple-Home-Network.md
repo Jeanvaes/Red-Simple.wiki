@@ -1,4 +1,4 @@
-# Red simple en la casa de Juanita
+# SIMPLE NETWORK AT JUANITA'S HOME
 ## Objetivo
 Se busca que por medio de una red, la familia de Juanita y ella puedan acceder a una red y también llegar al servidor cisco.com, ubicado en una parte lejana de la casa, utilizando el software Packet Tracer.
 
@@ -18,21 +18,26 @@ Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conec
 ### Cableado
 En la topología lógica: 
 
-Los dos computadores de escritorio, nombrados distinto. El "Escritorio Sala" se encuentra conectado de su puerto FastEthernet0 al puerto Ethernet 1 del router, esta conexión se hizo a través de un cable directo de cobre.
+- El "Escritorio Sala" se encuentra conectado de su puerto FastEthernet0 al puerto Ethernet 1 del router, esta conexión se hizo a través de un cable directo de cobre.
 
-El "Escritorio Habitación" esta conectado de su puerto FastEthernet0 al puerto Ethernet 2 del router, y se conecto por medio de un cable directo de cobre.
+- El "Escritorio Habitación" esta conectado de su puerto FastEthernet0 al puerto Ethernet 2 del router, y se conecto por medio de un cable directo de cobre.
 
-El "Portátil" esta conectado por medio de su puerto Wireless0 al puerto Wireless, estos son los puertos activos en cada dispositivo, esta conexión se hace vía Wireless.
+- El "Portátil" esta conectado por medio de su puerto Wireless0 al puerto Wireless, estos son los puertos activos en cada dispositivo, esta conexión se hace vía Wireless.
 
-El "IPhone" esta conectado de su Wireless0 al Wireless del router, esta conexión es por medio de la tecnología WIFI.
+- El "IPhone" esta conectado de su Wireless0 al Wireless del router, esta conexión es por medio de la tecnología WIFI.
 
-El Cable modem esta comunicándose al router por medio de su puerto Port1 el cual se conecta al puerto Internet del router, la conexión se hizo a través de un cable directo de cobre.
-El cable modem conecta su puerto Port0 coaxial al puerto Coaxial7 de la nube de internet, esta conexión se hace por medio de un cable coaxial.
+- El Cable modem esta comunicándose al router por medio de su puerto Port1 el cual se conecta al puerto Internet del router, la conexión se hizo a través de un cable directo de cobre.
+- El cable modem conecta su puerto Port0 coaxial al puerto Coaxial7 de la nube de internet, esta conexión se hace por medio de un cable coaxial.
 
-La "nube de internet" tiene activo su puerto Ethernet6 el cual se conecta con el puerto FastEthernet0 del servidor cisco.com.
+- La "nube de internet" tiene activo su puerto Ethernet6 el cual se conecta con el puerto FastEthernet0 del servidor cisco.com.
 
-### Topología Física
-En la topología física se puede observar la ubicación real de los dispositivos en la casa de Juanita, también se observa una forma de cableado de la red en la casa física de Juanita, también se observa por medio de una función de Packet Tracer ver el rango del router para conexiones Wireless.
+### Modo Físico
+En el modo físico se puede observar la ubicación real de los dispositivos en la casa de Juanita, también se observa una forma de cableado de la red en la casa física, de igual manera, por medio de una función de Packet Tracer se puede ver el rango de señal radioeléctrica del router ubicado en la sala para conexiones Wireless.
+
+### Tipos de Red
+En la casa de Juanita se implementa una red LAN (Local Area Network) la cual se conecta al internet por medio del cable modem y al otro lado tenemos una red LAN con el servidor **cisco.com**
+
+### Topología de Red
 
 ## Configuración
 #### Router
