@@ -81,7 +81,7 @@ Finalmente se configuró el nombre de la red Wireles o SSID a la cual se conecta
 ![router wireless settings](https://user-images.githubusercontent.com/99001433/183515810-219e4b5c-2a64-4bc1-a047-a2c171574124.png)
 
 ### Servidor
-El servidor, encargado de almacenar la información que se encuentra en la página, está configurado con una dirección IP estática, que es la misma IPv4 del servidor DNS que se digito en el router la cual es **200.55.120.120**; luego se digitó una Subnet Mask, una Default Gateway y, finalmente, se prosiguió con el servicio DNS en el cual se registró la pagina **cisco.com** en la IP **200.55.120.120**.
+El servidor, encargado de almacenar la información que se encuentra en la página, está configurado con una dirección IP estática, que es la misma IPv4 del servidor DNS que se digito en el router la cual es **200.55.120.120**; luego se digitó una Subnet Mask, una Default Gateway y, finalmente, se prosiguió con el servicio DNS en el cual se registró la pagina **cisco.com** en la IP **200.55.120.120**. Con respecto al servicio DHCP del servidor **cisco.com**, se configuró en una interfaz similar a la que dispone el Wireless router, con capacidad máxima de 50 usuarios conectados simultáneamente.
 
 ![server DNS](https://user-images.githubusercontent.com/99001433/183515834-e3657f3e-6211-4b6e-ace9-bb6e79c31c5a.png)
 
@@ -97,7 +97,7 @@ En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para p
 [2] "Imagen"
 
 ## Desafíos
-Unos de los desafíos encontrados en la elaboración de la red, fue que en la configuración del servidor DNS en el router tenia una IP obtenida de modo estática, que tocaba colocarla como IPv4 del servidor en donde estaba montada la pagina web. Luego nos dimos cuenta que esa IP en el router es la IP de un servidor que esta en otro lugar..
+Comprender con totalidad la información relacionada a la configuración de las conexiones entre dispositivos, teniendo en cuenta el tipo de conexión óptimo en cada caso y los puertos de cada dispositivo a los que han de ser conectados, considerando los precios de instalación en el modo físico del cableado estructurado aplicados a la vida real.
 
 ## Conclusiones
 Se elaboró una red la cual permite acceder a una página web desde cuatro dispositivos finales que se encuentran en un hogar. Para esto se empleó el software Packet Tracer donde se hizo el diseño de la red. Dentro de la configuración se implementaron protocolos vitales para la conexión como lo DHCP, DNS, etc. Por ultimo también se implemento un cableado apropiado para cada dispositivo.
