@@ -99,6 +99,7 @@ En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para p
 
 ## Referencias Bibliográficas
 [1] «Simple Network - Getting Started with cisco Packet Tracer» www.cisco.com.
+
 [2] «Apartamentos 2 habitaciones 3D - Post 9», Planos y Casas Esp. https://planosycasasesp.blogspot.com/2019/05/apartamentos-2-habitaciones-3d.html.
 
 ## Desafíos
