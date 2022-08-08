@@ -4,11 +4,11 @@ Se busca que por medio de una red la familia de Juanita y ella puedan acceder a 
 
 ## Desarrollo
 ### Disposición
-Se creó una red local a la que se conectan 8 dispositivos  de Packet Tracer los cuales son:
-- 2 computadores de escritorio conectados a través de cable de cobre directo
-- 1 laptop conectada de manera inalámbrica
-- 1 smartphone conectado de manera inalámbrica
-- 1 cable modem
+Se creó una red a la que se conectan 8 dispositivos de Packet Tracer los cuales son:
+- 2 Computadores de escritorio conectados a través de cable de cobre directo
+- 1 Laptop conectada de manera inalámbrica
+- 1 Smartphone conectado de manera inalámbrica
+- 1 Cable Modem
 - 1 Wireless Router
 - 1 Nube de Internet
 - 1 servidor
