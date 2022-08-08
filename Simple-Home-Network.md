@@ -31,6 +31,3 @@ En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para p
 
 ## Conclusiones
 Se elaboró una red la cual permite acceder a una página web desde cuatro dispositivos que se encuentran en un hogar. Para esto se empleó el software Packet Tracer donde se hizo el diseño de la red
-
-## Tarea
-Enlace a la Wiki en Bitbucket/github, donde se documente todo el desarrollo de su solución (elementos de red, tipos de redes, topologías, arquitecturas, servicios, modelos, protocolos, etc.). Adicionalmente, referencias, conclusiones y desafíos encontrados durante el desarrollo de su solución.
