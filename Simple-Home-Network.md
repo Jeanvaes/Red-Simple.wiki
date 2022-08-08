@@ -44,8 +44,10 @@ En la casa de Juanita se implementa una red LAN (Local Area Network) la cual se 
 ## Configuración
 #### Router
 Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectados. Además de esto, se le asignó un servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos.
+
 #### Servidor
 El servidor, encargado de almacenar la información que se encuentra en la página, está configurado con una dirección IP estática, que es la misma IPv4 del servidor DNS que se digito en el router. Luego se prosiguió con los servicios del servidor, como el servidor DHCP para el manejo y asignacion de IPs, luego el servidor DNS en el cual esta montada la pagina cisco.com.
+
 #### Dispositivos
 Los dispositivos que se encuentran dentro del hogar están configurados según su tipo de conexión. Los computadores de escritorio que están conectados por cable no necesitaron de ninguna configuración distinta de obtener su IPv4 por medio del servidor DHCP del router, mientras que los dispositivos inalámbricos los cuales son la laptop y el smartphone, establecieron su conexión en una interfaz la cual detecta la señal del router y muestra su SSID para identificarlo, y también pidieron su IPv4 por medio del servidor DHCP.<br>
 En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para poder conectarse de forma inalámbrica, ya que por defecto viene diseñada para conectarse mediante cable de cobre directo. El proceso fue apagar la laptop, quitar el modulo de conexión guiada y cambiarlo por el WP00030 para conexiones Wireless. 
@@ -54,6 +56,7 @@ En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para p
 [1] “Simple Network - Getting Started with cisco Packet Tracer” www.cisco.com.
 
 ## Desafíos
+Unos de los desafíos encontrados en la elaboración de la red, fue que en la configuración del servidor DNS en el router tenia una IP obtenida de modo estática, que tocaba colocarla como IPv4 del servidor en donde estaba montada la pagina web. Luego nos dimos cuenta que esa IP en el router es la IP de un servidor que esta en otro lugar..
 
 ## Conclusiones
 Se elaboró una red la cual permite acceder a una página web desde cuatro dispositivos finales que se encuentran en un hogar. Para esto se empleó el software Packet Tracer donde se hizo el diseño de la red. Dentro de la configuración se implementaron protocolos vitales para la conexión como lo DHCP, DNS, etc. Por ultimo también se implemento un cableado apropiado para cada dispositivo.
