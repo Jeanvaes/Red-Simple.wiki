@@ -43,7 +43,9 @@ La topología conformada por los 2 computadores de escritorio, laptop, smartphon
 
 ## Configuración de Servicios
 #### Router
-Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectados. Además de esto, se le asignó un servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos.
+Como primera configuración se asignó una dirección IPv4 estática al router la cual es 192.168.0.1, con una Subnet Mask 255.255.255.0
+
+Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectado con un rango de 192.168.0.99-148. Además de esto, se le asignó un servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos.
 
 #### Servidor
 El servidor, encargado de almacenar la información que se encuentra en la página, está configurado con una dirección IP estática, que es la misma IPv4 del servidor DNS que se digito en el router. Luego se prosiguió con los servicios del servidor, como el servidor DHCP para el manejo y asignacion de IPs, luego el servidor DNS en el cual esta montada la pagina cisco.com.
