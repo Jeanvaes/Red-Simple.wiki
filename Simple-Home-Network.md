@@ -1,6 +1,6 @@
 # Red simple en la casa de Juanita
 ## Objetivo
-Se busca que por medio de una red la familia de Juanita y ella puedan acceder a una red y también llegar al servidor cisco.com, ubicado en una parte lejana de la casa, utilizando el software Packet Tracer.
+Se busca que por medio de una red, la familia de Juanita y ella puedan acceder a una red y también llegar al servidor cisco.com, ubicado en una parte lejana de la casa, utilizando el software Packet Tracer.
 
 ## Desarrollo
 ### Disposición
@@ -13,7 +13,10 @@ Se creó una red a la que se conectan 8 dispositivos de Packet Tracer los cuales
 - 1 Nube de Internet
 - 1 servidor
 
-Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un cable modem mediante un cable de cobre directo, el modem se encuentra conectado a la nube que representa al internet con un cable coaxial, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo.
+Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un cable modem mediante, el modem se encuentra conectado a la nube que representa al internet, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo. Lo mencionado anteriormente representa una red simple con el objetivo de conectarse y acceder al servicio de un servidor.
+
+### Cableado
+En el modo lógico, los dos computadores de escritorio, nombrados distinto. "Escritorio Sala" se encuentra conectado de su puerto FastEthernet0 al puerto Ethernet 1, esta conexión se hizo a través de un cable directo de cobre.
 
 ### Configuración
 #### Router
