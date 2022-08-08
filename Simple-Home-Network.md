@@ -4,12 +4,16 @@ Se busca que por medio de una red la familia de Juanita y ella puedan acceder a 
 
 ## Desarrollo
 ### Disposición
-Se creó una red local a la que se conectan 4 dispositivos los cuales son:
+Se creó una red local a la que se conectan 8 dispositivos  de Packet Tracer los cuales son:
 - 2 computadores de escritorio conectados a través de cable de cobre directo
 - 1 laptop conectada de manera inalámbrica
 - 1 smartphone conectado de manera inalámbrica
+- 1 cable modem
+- 1 Wireless Router
+- 1 Nube de Internet
+- 1 servidor
 
-Estos dispositivos se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un modem mediante un cable de cobre directo, el modem se encuentra conectado a la nube que representa al internet con un cable coaxial, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo.
+Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un cable modem mediante un cable de cobre directo, el modem se encuentra conectado a la nube que representa al internet con un cable coaxial, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo.
 
 ### Configuración
 #### Router
