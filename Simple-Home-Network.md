@@ -16,21 +16,37 @@ Se creó una red a la que se conectan 8 dispositivos de Packet Tracer los cuales
 Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un cable modem mediante, el modem se encuentra conectado a la nube que representa al internet, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo. Lo mencionado anteriormente representa una red simple con el objetivo de conectarse y acceder al servicio de un servidor.
 
 ### Cableado
-En el modo lógico, los dos computadores de escritorio, nombrados distinto. "Escritorio Sala" se encuentra conectado de su puerto FastEthernet0 al puerto Ethernet 1, esta conexión se hizo a través de un cable directo de cobre.
+En la topología lógica: 
 
-### Configuración
+Los dos computadores de escritorio, nombrados distinto. El "Escritorio Sala" se encuentra conectado de su puerto FastEthernet0 al puerto Ethernet 1 del router, esta conexión se hizo a través de un cable directo de cobre.
+
+El "Escritorio Habitación" esta conectado de su puerto FastEthernet0 al puerto Ethernet 2 del router, y se conecto por medio de un cable directo de cobre.
+
+El "Portátil" esta conectado por medio de su puerto Wireless0 al puerto Wireless, estos son los puertos activos en cada dispositivo, esta conexión se hace vía Wireless.
+
+El "IPhone" esta conectado de su Wireless0 al Wireless del router, esta conexión es por medio de la tecnología WIFI.
+
+El Cable modem esta comunicándose al router por medio de su puerto Port1 el cual se conecta al puerto Internet del router, la conexión se hizo a través de un cable directo de cobre.
+El cable modem conecta su puerto Port0 coaxial al puerto Coaxial7 de la nube de internet, esta conexión se hace por medio de un cable coaxial.
+
+La "nube de internet" tiene activo su puerto Ethernet6 el cual se conecta con el puerto FastEthernet0 del servidor cisco.com.
+
+### Topología Física
+En la topología física se puede observar la ubicación real de los dispositivos en la casa de Juanita, también se observa una forma de cableado de la red en la casa física de Juanita, también se observa por medio de una función de Packet Tracer ver el rango del router para conexiones Wireless.
+
+## Configuración
 #### Router
-Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectados. Además de esto, se le asignó un DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos.
+Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectados. Además de esto, se le asignó un servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos.
 #### Servidor
-El servidor, encargado de almacenar la información que se encuentra en la página, está configurado con una dirección IP estática y el mismo servidor DNS al cual está conectado el router
+El servidor, encargado de almacenar la información que se encuentra en la página, está configurado con una dirección IP estática, que es la misma IPv4 del servidor DNS que se digito en el router. Luego se prosiguió con los servicios del servidor, como el servidor DHCP para el manejo y asignacion de IPs, luego el servidor DNS en el cual esta montada la pagina cisco.com.
 #### Dispositivos
-Los dispositivos que se encuentran dentro del hogar están configurados según su tipo de conexión. Los computadores de escritorio que están conectados por cable no necesitaron de ninguna configuración para conectarse al router, mientras que los dispositivos inalámbricos los cuales son la laptop y el smartphone, establecieron su conexión en una interfaz la cual detecta la señal del router y muestra su SSID para identificarlo.<br>
-En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para poder conectarse de forma inalámbrica, ya que por defecto viene diseñada para conectarse mediante cable de cobre directo.
+Los dispositivos que se encuentran dentro del hogar están configurados según su tipo de conexión. Los computadores de escritorio que están conectados por cable no necesitaron de ninguna configuración distinta de obtener su IPv4 por medio del servidor DHCP del router, mientras que los dispositivos inalámbricos los cuales son la laptop y el smartphone, establecieron su conexión en una interfaz la cual detecta la señal del router y muestra su SSID para identificarlo, y también pidieron su IPv4 por medio del servidor DHCP.<br>
+En el caso de la laptop fue necesario instalarle una tarjeta de red o NIC para poder conectarse de forma inalámbrica, ya que por defecto viene diseñada para conectarse mediante cable de cobre directo. El proceso fue apagar la laptop, quitar el modulo de conexión guiada y cambiarlo por el WP00030 para conexiones Wireless. 
 
 ## Referencias
-[1] “1125 - CREAR UNA RED SIMPLE CON PACKET TRACER,” www.youtube.com. https://youtu.be/FA0D6bQjPg4 (accessed Aug. 07, 2022).
+[1] “Simple Network - Getting Started with cisco Packet Tracer” www.cisco.com.
 
 ## Desafíos
 
 ## Conclusiones
-Se elaboró una red la cual permite acceder a una página web desde cuatro dispositivos que se encuentran en un hogar. Para esto se empleó el software Packet Tracer donde se hizo el diseño de la red
+Se elaboró una red la cual permite acceder a una página web desde cuatro dispositivos finales que se encuentran en un hogar. Para esto se empleó el software Packet Tracer donde se hizo el diseño de la red. Dentro de la configuración se implementaron protocolos vitales para la conexión como lo DHCP, DNS, etc. Por ultimo también se implemento un cableado apropiado para cada dispositivo.
