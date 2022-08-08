@@ -38,10 +38,10 @@ En el modo físico se puede observar la ubicación real de los dispositivos en l
 En la casa de Juanita se implementa una red LAN (Local Area Network) la cual se conecta al internet por medio del cable modem y al otro lado tenemos una red LAN con el servidor **cisco.com**
 
 ### Topología de Red
+La topología conformada por los 2 computadores de escritorio, laptop, smartphone y router se puede describir como una topología de estrella, ya que estos 4 dispositivos terminales están conectados a un router inalámbrico simulando el centro de la estrella.
 
-![hola](https://assets-global.website-files.com/620d42e86cb8ec4d0839e59d/6230ee03762e4e5318c33297_61ca0988bf85585f5ccc26b5_Local-Area-Network-Diagram.jpeg)
 
-## Configuración
+## Configuración de Servicios
 #### Router
 Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectados. Además de esto, se le asignó un servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos.
 
