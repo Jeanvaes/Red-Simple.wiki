@@ -39,7 +39,7 @@ Se creó una red a la que se conectan 8 dispositivos de Packet Tracer los cuales
 
 ![server](https://user-images.githubusercontent.com/99001433/183515270-84b0e3ff-04d4-46ec-9cac-dd1266de0894.png)
 
-Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un cable modem mediante, el modem se encuentra conectado a la nube que representa al internet, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo. Lo mencionado anteriormente representa una red simple con el objetivo de conectarse y acceder al servicio de un servidor.
+Los 2 computadores de escritorio, un smartphone y una laptop se encuentran conectados a un router inalámbrico, el cual a su vez está conectado a un cable modem, el modem se encuentra conectado(por medio de un cable coaxial) a la nube que representa el internet, a la cual se encuentra conectado el servidor de **cisco.com** mediante un cable de cobre directo. Lo mencionado anteriormente representa una red simple con el objetivo de conectarse y acceder al servicio de un servidor.
 
 ### Cableado
 En la topología lógica: 
