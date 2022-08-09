@@ -10,7 +10,7 @@ Se busca que por medio de una red, la familia de Juanita y ella puedan acceder a
 ## Desarrollo
 ### Disposición
 Se creó una red a la que se conectan 8 dispositivos de Packet Tracer los cuales son:
-- 2 Computadores de escritorio conectados a través de cable de cobre directo}
+- 2 Computadores de escritorio conectados a través de cable de cobre directo.
 
 ![pc sala](https://user-images.githubusercontent.com/99001433/183514968-c03cc2b0-1f96-4c46-8961-35f81a757cdd.png)
 ![pc habitacion](https://user-images.githubusercontent.com/99001433/183515035-41adf0f1-1d89-4e55-8576-5e23e3d402ad.png)
