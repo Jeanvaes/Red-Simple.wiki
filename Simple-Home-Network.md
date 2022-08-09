@@ -59,11 +59,11 @@ En la topología lógica:
 
 ![cable coaxial](https://user-images.githubusercontent.com/99001433/183515434-62883a9c-1b30-4f78-853c-25468fd329af.png)
 
-- Cableado guiado por cable de cobre directo.
+- Cableado guiado por cable coaxial.
 
 ![cable cobre](https://user-images.githubusercontent.com/99001433/183515436-c5dc5252-a144-4948-90a6-8303970a5a87.png)
 
-- Cableado guiado por cable coaxial.
+- Cableado guiado por cable de cobre directo .
 
 ![image](https://user-images.githubusercontent.com/93943264/183536669-aa3737ed-d04f-4afc-86dd-852ddb5cb0d6.png)
 
