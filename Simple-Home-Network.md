@@ -58,7 +58,16 @@ En la topología lógica:
 - La "nube de internet" tiene activo su puerto Ethernet6 el cual se conecta con el puerto FastEthernet0 del servidor cisco.com.
 
 ![cable coaxial](https://user-images.githubusercontent.com/99001433/183515434-62883a9c-1b30-4f78-853c-25468fd329af.png)
+
+- Cableado guiado por cable de cobre directo.
+
 ![cable cobre](https://user-images.githubusercontent.com/99001433/183515436-c5dc5252-a144-4948-90a6-8303970a5a87.png)
+
+- Cableado guiado por cable coaxial.
+
+![image](https://user-images.githubusercontent.com/93943264/183536669-aa3737ed-d04f-4afc-86dd-852ddb5cb0d6.png)
+
+- Cableado no guiado Wireless. 
 
 ### Modo Físico
 En el modo físico se puede observar la ubicación real de los dispositivos en la casa de Juanita, también se observa una forma de cableado de la red en la casa física, de igual manera, por medio de una función de Packet Tracer se puede ver el rango de señal radioeléctrica del router ubicado en la sala para conexiones Wireless.
