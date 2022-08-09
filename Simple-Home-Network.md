@@ -10,32 +10,32 @@ Se busca que por medio de una red, la familia de Juanita y ella puedan acceder a
 ## Desarrollo
 ### Disposición
 Se creó una red a la que se conectan 8 dispositivos de Packet Tracer los cuales son:
-- 2 Computadores de escritorio conectados a través de cable de cobre directo.
+- 2 Computadores de escritorio conectados de manera guiada.
 
 ![pc sala](https://user-images.githubusercontent.com/99001433/183514968-c03cc2b0-1f96-4c46-8961-35f81a757cdd.png)
 ![pc habitacion](https://user-images.githubusercontent.com/99001433/183515035-41adf0f1-1d89-4e55-8576-5e23e3d402ad.png)
 
-- 1 Laptop conectada de manera inalámbrica
+- 1 Laptop. 
 
 ![laptop](https://user-images.githubusercontent.com/99001433/183515127-91ff13a5-9359-4634-b60a-b34416b15177.png)
 
-- 1 Smartphone conectado de manera inalámbrica
+- 1 Smartphone.
 
 ![phone](https://user-images.githubusercontent.com/99001433/183515143-22e2f1a8-21ec-4b6a-b572-8559d4ad96b2.png)
 
-- 1 Cable Modem
+- 1 Cable Modem.
 
 ![modem](https://user-images.githubusercontent.com/99001433/183515180-b64c260b-3a76-406d-8974-003ff5ec0f3b.png)
 
-- 1 Wireless Router
+- 1 Wireless Router.
 
 ![router](https://user-images.githubusercontent.com/99001433/183515221-fad97d37-109c-4d9a-a67e-b5283f49658b.png)
 
-- 1 Nube de Internet
+- 1 Nube de Internet.
 
 ![nube](https://user-images.githubusercontent.com/99001433/183515248-d633fcbe-fa89-44ab-8556-b19ac19749c3.png)
 
-- 1 servidor
+- 1 servidor.
 
 ![server](https://user-images.githubusercontent.com/99001433/183515270-84b0e3ff-04d4-46ec-9cac-dd1266de0894.png)
 
@@ -48,7 +48,7 @@ En la topología lógica:
 
 - El "Escritorio Habitación" esta conectado de su puerto FastEthernet0 al puerto Ethernet 2 del router, y se conecto por medio de un cable directo de cobre.
 
-- El "Portátil" esta conectado por medio de su puerto Wireless0 al puerto Wireless, estos son los puertos activos en cada dispositivo, esta conexión se hace vía Wireless.
+- El "Portátil" esta conectado por medio de su puerto Wireless0 al puerto Wireless del router, estos son los puertos activos en cada dispositivo, esta conexión se hace vía Wireless.
 
 - El "IPhone" esta conectado de su Wireless0 al Wireless del router, esta conexión es por medio de la tecnología WIFI.
 
@@ -66,7 +66,7 @@ En el modo físico se puede observar la ubicación real de los dispositivos en l
 ![fisica casa](https://user-images.githubusercontent.com/99001433/183515544-61812ef6-6397-4b68-a449-a301499f8938.png)
 
 ### Tipos de Red
-En la casa de Juanita se implementa una red LAN (Local Area Network) la cual se conecta al internet por medio del cable modem y al otro lado tenemos una red LAN con el servidor **cisco.com**
+En la casa de Juanita se implementa una red LAN (Local Area Network) la cual se conecta al internet por medio del cable modem y al otro lado tenemos una red LAN con el servidor **cisco.com**.
 
 ### Topología de Red
 La topología conformada por los 2 computadores de escritorio, laptop, smartphone y router se puede describir como una topología de estrella, ya que estos 4 dispositivos finales están conectados a un router inalámbrico simulando el centro de la estrella.
@@ -77,7 +77,7 @@ La topología conformada por los 2 computadores de escritorio, laptop, smartphon
 ### Router
 Como primera configuración se asignó una dirección IPv4 estática al router la cual es **192.168.0.1**, con una Subnet Mask **255.255.255.0**.
 
-Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectado con un rango de **192.168.0.99-148**. Además de esto, se le asignó una dirección IP al servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos cuya dirección es **200.55.120.120**.
+Para facilitar el asignamiento de direcciones IP a los dispositivos conectados dentro de la red local, se configuró el router para asignar estas direcciones mediante el protocolo DHCP, el cual en este caso cuenta con capacidad de albergar 50 usuarios conectados con un rango de **192.168.0.99-148**. Además de esto, se le asignó una dirección IP al servidor DNS el cual contiene la URL de la página web **cisco.com** para facilitar el acceso a la página desde los dispositivos. La dirección de la pagina es **200.55.120.120**.
 
 ![router network setup](https://user-images.githubusercontent.com/99001433/183515781-53c4494c-9c71-4c5c-9121-530f6d6a15b5.png)
 
